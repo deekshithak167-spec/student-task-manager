@@ -211,12 +211,12 @@ The backend test suite uses Node's built-in test runner. The frontend suite uses
 
 Add final screenshots before public submission:
 
-- Registration page
-- Login page
-- Dashboard with real account data
-- Task list with search and filters
-- Create/edit task form
-- Mobile task view
+- Registration page:![Registration Page](screenshots%20copy/registration.png)
+
+- Login page:![Login Page](screenshots%20copy/login.png)
+- Dashboard with real account data:![ student Dashboard](screenshots%20copy/dashboard.png)
+- Task list with search and filters:![Task List](screenshots%20copy/mytask.png)
+- add task:![Add Task](screenshots%20copy/addtask.png)
 
 Do not use screenshots containing real passwords, JWTs, MongoDB credentials, or personal account information.
 
@@ -275,7 +275,7 @@ CodeZero was used as a coding assistant during this project. The following activ
 
 5. **Security review and repository preparation**
    - Asked CodeZero to review authentication, JWT/password handling, task ownership, CORS, environment secrets, and repository ignore rules.
-   - It found No issues were reported in the security areas reviewed. This does not guarantee that the application is completely vulnerability-free. in the reviewed code and confirmed that the local `.env` was untracked and ignored.
+   - It fouNo issues were reported in the security areas reviewed. This does not guarantee that the application is completely vulnerability-free. in the reviewed code and confirmed that the local `.env` was untracked and ignored.
    - CodeZero then added placeholder-only frontend environment documentation and a beginner-friendly repository README.
 
 The project owner will create screenshots, create GitHub and hosting accounts, configure Atlas and deployment secrets, publish, and send the company submission.
