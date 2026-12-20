@@ -257,12 +257,12 @@ CodeZero was used as a coding assistant during this project. The following activ
 1. **MongoDB integration and model validation**
    - Asked CodeZero to review and continue the Stage 2 MongoDB integration.
    - It verified Mongoose models and startup database connection handling.
-   - Result: 21 backend tests later passed, including model validation and MongoDB persistence.
+   - Result:Backend tests were executed. The final test run reported 19 of 21 tests passing, with two MongoDB persistence tests blocked by Atlas network restrictions.
 
 2. **Authentication and task API verification**
    - Asked CodeZero to inspect and verify registration, login, protected routes, JWT handling, task CRUD, and cross-user task isolation.
    - CodeZero ran the existing backend test suite and confirmed that authenticated task operations are ownership-scoped.
-   - Result: 21 backend tests passed.
+   - Result: Authentication and task API tests were reviewed. Refer to the final test report for the exact passing and blocked test counts.
 
 3. **Frontend workflow verification**
    - Asked CodeZero to run and inspect the frontend test suite for login, logout, protected routes, task CRUD, search, filters, sorting, dashboard statistics, and UI states.
@@ -275,12 +275,12 @@ CodeZero was used as a coding assistant during this project. The following activ
 
 5. **Security review and repository preparation**
    - Asked CodeZero to review authentication, JWT/password handling, task ownership, CORS, environment secrets, and repository ignore rules.
-   - It found no security vulnerabilities in the reviewed code and confirmed that the local `.env` was untracked and ignored.
+   - It found No issues were reported in the security areas reviewed. This does not guarantee that the application is completely vulnerability-free. in the reviewed code and confirmed that the local `.env` was untracked and ignored.
    - CodeZero then added placeholder-only frontend environment documentation and a beginner-friendly repository README.
 
 The project owner will create screenshots, create GitHub and hosting accounts, configure Atlas and deployment secrets, publish, and send the company submission.
 
-**Phase 7 verification note:** In the final CodeZero run, 19 of 21 backend tests passed. The two MongoDB persistence tests were blocked because the CodeZero test environment's IP is not allowed by the Atlas network rules; the project owner confirmed the connection works locally. These two tests are environment-blocked, not counted as passed. Frontend tests, build, and lint passed.
+**Phase 7 verification note:** The final CodeZero test run reported 19 of 21 backend tests passing. Two MongoDB persistence tests were blocked because the CodeZero testing environment could not access MongoDB Atlas due to network restrictions. The project owner independently confirmed that MongoDB Atlas connects successfully when running the application locally. These two tests remain unverified in the CodeZero environment. Frontend tests, production build, and lint passed according to the final CodeZero report.
 
 ## Final Submission Checklist
 
