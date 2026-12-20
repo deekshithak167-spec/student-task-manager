@@ -1,0 +1,33 @@
+# Dependencies and generated output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+coverage/
+*.log
+npm-debug.log*
+
+# Environment files and local overrides
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.local
+
+# Credentials, keys, and certificates
+credentials/
+secrets/
+credentials.json
+**/credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor and operating-system files
+.DS_Store
+.idea/

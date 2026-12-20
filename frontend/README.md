@@ -1,16 +1,16 @@
-# React + Vite
+# StudyFlow frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Run locally
 
-Currently, two official plugins are available:
+1. Configure `backend/.env` with the MongoDB URI and JWT secret from `backend/.env.example`, then start the backend from the repository root with `npm --prefix backend run dev`.
+2. Install frontend packages with `npm --prefix frontend install`.
+3. Start Vite with `npm --prefix frontend run dev` and open the local URL it prints. The development server proxies `/api` requests to `http://localhost:5000`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The frontend stores the backend's bearer token in `sessionStorage` for the current tab. For a deployment with a separately hosted API, set `VITE_API_BASE_URL` to the backend API base URL during the frontend build.
 
-## React Compiler
+## Checks
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `npm --prefix frontend test` runs the frontend component tests.
+- `npm --prefix frontend run lint` checks frontend source.
+- `npm --prefix frontend run build` creates the production bundle.
+- `npm --prefix backend test` runs the backend API and MongoDB tests.
